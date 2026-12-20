@@ -4,8 +4,8 @@
 import os
 
 ENTRY = (
-    "THIS IS MOM. don't tell Kevin but you get the good Tupperware "
-    "when I die. WAIT why is Kevin typing?? DELETE. love mom"
+    "THIS IS MOM. don't tell Kevin, you get my good Tupperware "
+    "(lids match!) when I die. WAIT Kevin typing?? DELETE. love mom"
 )
 
 
